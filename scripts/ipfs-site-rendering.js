@@ -59,7 +59,7 @@ const IPFS_SHARED_HEADER_TEMPLATE = `
         </span>
         Fediverse
       </a> -->
-      <a class="cta-button" href="https://www.linkedin.com/in/nicholaslochner/" target="_blank" rel="noopener" title="Open LinkedIn profile">
+      <a class="cta-button" href="https://www.linkedin.com/in/nicklochner/" target="_blank" rel="noopener" title="Open LinkedIn profile">
         LinkedIn
       </a>
       <a class="cta-button" href="https://www.npmjs.com/~lochner-lw" target="_blank" rel="noopener" title="Open npm profile">
