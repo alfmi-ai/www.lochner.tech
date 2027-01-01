@@ -5,16 +5,16 @@
   "ipnsId": "k2k4r8jw4dtnalpkgklrqeflhsgderg6a8wn5lix7bww1yjemm0rx7ye",
   "source": "https://lochner.tech",
   "manifestPath": "ipfs-version.json",
-  "gitRevision": "f9524150bf5b42fc53abed3ef03addcbabd096ed",
+  "gitRevision": "1761dd8928d84666f85f2d186637b0c279dd9639",
   "gitRevisionDirty": false,
   "gitRepositoryUrl": "https://github.com/alfmi-ai/www.lochner.tech",
-  "gitCommitUrl": "https://github.com/alfmi-ai/www.lochner.tech/commit/f9524150bf5b42fc53abed3ef03addcbabd096ed",
-  "gitTreeUrl": "https://github.com/alfmi-ai/www.lochner.tech/tree/f9524150bf5b42fc53abed3ef03addcbabd096ed",
+  "gitCommitUrl": "https://github.com/alfmi-ai/www.lochner.tech/commit/1761dd8928d84666f85f2d186637b0c279dd9639",
+  "gitTreeUrl": "https://github.com/alfmi-ai/www.lochner.tech/tree/1761dd8928d84666f85f2d186637b0c279dd9639",
   "includeGithubVerification": true,
-  "contentSha256": "4ef1eaf640a00b0e1ad19af35222c0ac0d965253698be6a26bd5c8b8dbbc9483",
+  "contentSha256": "17f5da3d95e818d04a767b27d1cc9402d8ab64d74fce8ba28c03d65f326abdb1",
   "previousContentSha256": [
-    "b7a55a3ed0ea91dba225651af8d909979722fe07fb26e9994cf3a08a33dfc53b",
-    "28967c9345c8e3dac844bb201f882a0c21401fb91d099602e2d4e8246d218572"
+    "28967c9345c8e3dac844bb201f882a0c21401fb91d099602e2d4e8246d218572",
+    "4ef1eaf640a00b0e1ad19af35222c0ac0d965253698be6a26bd5c8b8dbbc9483"
   ],
   "files": [
     {
@@ -29,8 +29,8 @@
     },
     {
       "path": "alfmi.ai.html",
-      "bytes": 89474,
-      "sha256": "18fd3d0023c898cdcb230451c1461e31b7dea91e21e35912a15d271a10160851"
+      "bytes": 89468,
+      "sha256": "5e2e6e67d15f1dad30cb54327e05cf415917aeaef710a5e4626ba6dcc4353ab4"
     },
     {
       "path": "assets/fonts/LochnerBrandSans-Bold.ttf",
@@ -84,13 +84,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 88214,
-      "sha256": "c1f4d76a0bee97f2fe8fdb5049564db106953eb0fd95abe3c9d2794fbef3fc9d"
+      "bytes": 88208,
+      "sha256": "00115599297134e2ea1b0b6230e4bed2ad8970ee21d0b7b41c469564d8c22725"
     },
     {
       "path": "lochner-apparel.html",
-      "bytes": 85282,
-      "sha256": "1f888c4094f7eb54fa8f29504647449c7123a679cf71aea9c9ea6a732ae644c5"
+      "bytes": 85276,
+      "sha256": "fdeea72cf930f1710c49d8fe5fd5de18a6fc08d9116bef7ad14f5698ab99568f"
     }
   ]
 }
